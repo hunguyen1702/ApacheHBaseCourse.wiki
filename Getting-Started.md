@@ -31,7 +31,7 @@ $ cd hbase-<?eval ${project.version}?>/
   </property>
 </configuration>
 ```
-###### 5. Run *./bin/start-hbase.sh*
+###### 5. Run `./bin/start-hbase.sh`
 
 ### Intermediate - Pseudo-Distributed Local Install
 
