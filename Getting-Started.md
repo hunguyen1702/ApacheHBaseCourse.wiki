@@ -13,15 +13,12 @@ This guide describes the setup of a standalone HBase instance running against th
 
 1. [Download HBase](http://www.apache.org/dyn/closer.cgi/hbase/)
 2. Extract the downloaded file, and change to the newly-created directory.
-
 ```
 $ tar xzvf hbase-<?eval ${project.version}?>-bin.tar.gz
 $ cd hbase-<?eval ${project.version}?>/
 ```
-
 3. Edit `hbase-env.sh` file: set the `JAVA_HOME` to your java path
 4. Edit conf/hbase-site.xml, which is the main HBase configuration file:
-
 ```
 <configuration>
   <property>
@@ -34,5 +31,4 @@ $ cd hbase-<?eval ${project.version}?>/
   </property>
 </configuration>
 ```
-
 5. Run *./bin/start-hbase.sh*
