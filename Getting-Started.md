@@ -82,7 +82,7 @@ testuser
 
 ###### 5. `./start-hbase.sh`
 
-*Note: your `test_user` must have access right to `/usr/local` folder*
+*Note: your `testuser` must have access right to `/usr/local` folder*
 
 ###### 6. Run `jps` command to check that `HMaster` is running
 
